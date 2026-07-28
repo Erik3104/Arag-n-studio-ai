@@ -1,0 +1,486 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|c:\\users\\eriks\\source\\repos\\aragonstudioai\\aragonstudioai\\application\\command.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|solutionrelative:aragonstudioai\\application\\command.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|c:\\users\\eriks\\source\\repos\\aragonstudioai\\aragonstudioai\\tools\\observe\\getallviewstool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|solutionrelative:aragonstudioai\\tools\\observe\\getallviewstool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|c:\\users\\eriks\\source\\repos\\aragonstudioai\\aragonstudioai\\ai\\services\\chatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|solutionrelative:aragonstudioai\\ai\\services\\chatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|c:\\users\\eriks\\source\\repos\\aragonstudioai\\aragonstudioai\\application\\apphost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|solutionrelative:aragonstudioai\\application\\apphost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|c:\\users\\eriks\\source\\repos\\aragonstudioai\\aragonstudioai\\context\\projectcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|solutionrelative:aragonstudioai\\context\\projectcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|c:\\users\\eriks\\source\\repos\\aragonstudioai\\aragonstudioai\\application\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|solutionrelative:aragonstudioai\\application\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|c:\\users\\eriks\\source\\repos\\aragonstudioai\\aragonstudioai\\ai\\toolcalling\\toolcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|solutionrelative:aragonstudioai\\ai\\toolcalling\\toolcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|c:\\users\\eriks\\source\\repos\\aragonstudioai\\aragonstudioai\\application\\app.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|solutionrelative:aragonstudioai\\application\\app.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|c:\\users\\eriks\\source\\repos\\aragonstudioai\\aragonstudioai\\ai\\toolcalling\\toolregistry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|solutionrelative:aragonstudioai\\ai\\toolcalling\\toolregistry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|c:\\users\\eriks\\source\\repos\\aragonstudioai\\aragonstudioai\\tools\\observe\\getprojectinfotool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|solutionrelative:aragonstudioai\\tools\\observe\\getprojectinfotool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|c:\\users\\eriks\\source\\repos\\aragonstudioai\\aragonstudioai\\tools\\observe\\getactiveviewtool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|solutionrelative:aragonstudioai\\tools\\observe\\getactiveviewtool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|c:\\users\\eriks\\source\\repos\\aragonstudioai\\aragonstudioai\\tools\\observe\\getelementcounttool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|solutionrelative:aragonstudioai\\tools\\observe\\getelementcounttool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|c:\\users\\eriks\\source\\repos\\aragonstudioai\\aragonstudioai\\tools\\observe\\getselectedelementstool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|solutionrelative:aragonstudioai\\tools\\observe\\getselectedelementstool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|c:\\users\\eriks\\source\\repos\\aragonstudioai\\aragonstudioai\\ai\\toolcalling\\itool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|solutionrelative:aragonstudioai\\ai\\toolcalling\\itool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|c:\\users\\eriks\\source\\repos\\aragonstudioai\\aragonstudioai\\ai\\toolcalling\\toolresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|solutionrelative:aragonstudioai\\ai\\toolcalling\\toolresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|c:\\users\\eriks\\source\\repos\\aragonstudioai\\aragonstudioai\\ai\\toolcalling\\toolexecutor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|solutionrelative:aragonstudioai\\ai\\toolcalling\\toolexecutor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|c:\\users\\eriks\\source\\repos\\aragonstudioai\\aragonstudioai\\ai\\providers\\mock\\mockprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|solutionrelative:aragonstudioai\\ai\\providers\\mock\\mockprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|c:\\users\\eriks\\source\\repos\\aragonstudioai\\aragonstudioai\\ui\\main\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|solutionrelative:aragonstudioai\\ui\\main\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|c:\\users\\eriks\\source\\repos\\aragonstudioai\\aragonstudioai\\ai\\providers\\deepseek\\deepseekprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|solutionrelative:aragonstudioai\\ai\\providers\\deepseek\\deepseekprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|c:\\users\\eriks\\source\\repos\\aragonstudioai\\aragonstudioai\\context\\conversationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|solutionrelative:aragonstudioai\\context\\conversationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|c:\\users\\eriks\\source\\repos\\aragonstudioai\\aragonstudioai\\domain\\valueobject\\chatmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|solutionrelative:aragonstudioai\\domain\\valueobject\\chatmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|c:\\users\\eriks\\source\\repos\\aragonstudioai\\aragonstudioai\\configuration\\appsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|solutionrelative:aragonstudioai\\configuration\\appsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|c:\\users\\eriks\\source\\repos\\aragonstudioai\\aragonstudioai\\ai\\contracts\\iaiprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|solutionrelative:aragonstudioai\\ai\\contracts\\iaiprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|c:\\users\\eriks\\source\\repos\\aragonstudioai\\aragonstudioai\\context\\revitcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|solutionrelative:aragonstudioai\\context\\revitcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|c:\\users\\eriks\\source\\repos\\aragonstudioai\\aragonstudioai\\context\\usercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|solutionrelative:aragonstudioai\\context\\usercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|c:\\users\\eriks\\source\\repos\\aragonstudioai\\aragonstudioai\\context\\sessioncontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|solutionrelative:aragonstudioai\\context\\sessioncontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|c:\\users\\eriks\\source\\repos\\aragonstudioai\\aragonstudioai\\aragonstudioai.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|solutionrelative:aragonstudioai\\aragonstudioai.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|c:\\users\\eriks\\source\\repos\\aragonstudioai\\aragonstudioai\\ui\\main\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C96AA925-191F-4D9F-9311-B73EF488F529}|AragonStudioAI\\AragonStudioAI.csproj|solutionrelative:aragonstudioai\\ui\\main\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppHost.cs",
+              "DocumentMoniker": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\Application\\AppHost.cs",
+              "RelativeDocumentMoniker": "AragonStudioAI\\Application\\AppHost.cs",
+              "ToolTip": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\Application\\AppHost.cs",
+              "RelativeToolTip": "AragonStudioAI\\Application\\AppHost.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAcwCMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T23:54:18.889Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GetAllViewsTool.cs",
+              "DocumentMoniker": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\Tools\\Observe\\GetAllViewsTool.cs",
+              "RelativeDocumentMoniker": "AragonStudioAI\\Tools\\Observe\\GetAllViewsTool.cs",
+              "ToolTip": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\Tools\\Observe\\GetAllViewsTool.cs",
+              "RelativeToolTip": "AragonStudioAI\\Tools\\Observe\\GetAllViewsTool.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAcwEkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T03:34:51.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GetProjectInfoTool.cs",
+              "DocumentMoniker": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\Tools\\Observe\\GetProjectInfoTool.cs",
+              "RelativeDocumentMoniker": "AragonStudioAI\\Tools\\Observe\\GetProjectInfoTool.cs",
+              "ToolTip": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\Tools\\Observe\\GetProjectInfoTool.cs",
+              "RelativeToolTip": "AragonStudioAI\\Tools\\Observe\\GetProjectInfoTool.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAcwEoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T02:26:24.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ChatService.cs",
+              "DocumentMoniker": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\AI\\Services\\ChatService.cs",
+              "RelativeDocumentMoniker": "AragonStudioAI\\AI\\Services\\ChatService.cs",
+              "ToolTip": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\AI\\Services\\ChatService.cs",
+              "RelativeToolTip": "AragonStudioAI\\AI\\Services\\ChatService.cs",
+              "ViewState": "AgIAADwBAAAAAAAAAAAgwEYBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T05:01:25.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ToolRegistry.cs",
+              "DocumentMoniker": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\AI\\ToolCalling\\ToolRegistry.cs",
+              "RelativeDocumentMoniker": "AragonStudioAI\\AI\\ToolCalling\\ToolRegistry.cs",
+              "ToolTip": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\AI\\ToolCalling\\ToolRegistry.cs",
+              "RelativeToolTip": "AragonStudioAI\\AI\\ToolCalling\\ToolRegistry.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAA0wDEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T02:30:04.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "App.cs",
+              "DocumentMoniker": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\Application\\App.cs",
+              "RelativeDocumentMoniker": "AragonStudioAI\\Application\\App.cs",
+              "ToolTip": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\Application\\App.cs",
+              "RelativeToolTip": "AragonStudioAI\\Application\\App.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAcwEAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T22:14:06.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Command.cs",
+              "DocumentMoniker": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\Application\\Command.cs",
+              "RelativeDocumentMoniker": "AragonStudioAI\\Application\\Command.cs",
+              "ToolTip": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\Application\\Command.cs",
+              "RelativeToolTip": "AragonStudioAI\\Application\\Command.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAcwDoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T21:26:32.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ToolContext.cs",
+              "DocumentMoniker": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\AI\\ToolCalling\\ToolContext.cs",
+              "RelativeDocumentMoniker": "AragonStudioAI\\AI\\ToolCalling\\ToolContext.cs",
+              "ToolTip": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\AI\\ToolCalling\\ToolContext.cs",
+              "RelativeToolTip": "AragonStudioAI\\AI\\ToolCalling\\ToolContext.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAcwBsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T02:31:05.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProjectContext.cs",
+              "DocumentMoniker": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\Context\\ProjectContext.cs",
+              "RelativeDocumentMoniker": "AragonStudioAI\\Context\\ProjectContext.cs",
+              "ToolTip": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\Context\\ProjectContext.cs",
+              "RelativeToolTip": "AragonStudioAI\\Context\\ProjectContext.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAIwAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T04:58:23.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "GetActiveViewTool.cs",
+              "DocumentMoniker": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\Tools\\Observe\\GetActiveViewTool.cs",
+              "RelativeDocumentMoniker": "AragonStudioAI\\Tools\\Observe\\GetActiveViewTool.cs",
+              "ToolTip": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\Tools\\Observe\\GetActiveViewTool.cs",
+              "RelativeToolTip": "AragonStudioAI\\Tools\\Observe\\GetActiveViewTool.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAcwGIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T02:25:14.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\Application\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "AragonStudioAI\\Application\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\Application\\DependencyInjection.cs",
+              "RelativeToolTip": "AragonStudioAI\\Application\\DependencyInjection.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAqwDoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T05:02:05.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GetElementCountTool.cs",
+              "DocumentMoniker": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\Tools\\Observe\\GetElementCountTool.cs",
+              "RelativeDocumentMoniker": "AragonStudioAI\\Tools\\Observe\\GetElementCountTool.cs",
+              "ToolTip": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\Tools\\Observe\\GetElementCountTool.cs",
+              "RelativeToolTip": "AragonStudioAI\\Tools\\Observe\\GetElementCountTool.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T02:23:26.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GetSelectedElementsTool.cs",
+              "DocumentMoniker": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\Tools\\Observe\\GetSelectedElementsTool.cs",
+              "RelativeDocumentMoniker": "AragonStudioAI\\Tools\\Observe\\GetSelectedElementsTool.cs",
+              "ToolTip": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\Tools\\Observe\\GetSelectedElementsTool.cs",
+              "RelativeToolTip": "AragonStudioAI\\Tools\\Observe\\GetSelectedElementsTool.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAgwEUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T02:24:05.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ITool.cs",
+              "DocumentMoniker": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\AI\\ToolCalling\\ITool.cs",
+              "RelativeDocumentMoniker": "AragonStudioAI\\AI\\ToolCalling\\ITool.cs",
+              "ToolTip": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\AI\\ToolCalling\\ITool.cs",
+              "RelativeToolTip": "AragonStudioAI\\AI\\ToolCalling\\ITool.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAA1wAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T02:31:31.625Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ToolResult.cs",
+              "DocumentMoniker": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\AI\\ToolCalling\\ToolResult.cs",
+              "RelativeDocumentMoniker": "AragonStudioAI\\AI\\ToolCalling\\ToolResult.cs",
+              "ToolTip": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\AI\\ToolCalling\\ToolResult.cs",
+              "RelativeToolTip": "AragonStudioAI\\AI\\ToolCalling\\ToolResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T02:30:38.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ToolExecutor.cs",
+              "DocumentMoniker": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\AI\\ToolCalling\\ToolExecutor.cs",
+              "RelativeDocumentMoniker": "AragonStudioAI\\AI\\ToolCalling\\ToolExecutor.cs",
+              "ToolTip": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\AI\\ToolCalling\\ToolExecutor.cs",
+              "RelativeToolTip": "AragonStudioAI\\AI\\ToolCalling\\ToolExecutor.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAwCcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T02:29:33.344Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MockProvider.cs",
+              "DocumentMoniker": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\AI\\Providers\\Mock\\MockProvider.cs",
+              "RelativeDocumentMoniker": "AragonStudioAI\\AI\\Providers\\Mock\\MockProvider.cs",
+              "ToolTip": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\AI\\Providers\\Mock\\MockProvider.cs",
+              "RelativeToolTip": "AragonStudioAI\\AI\\Providers\\Mock\\MockProvider.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAmwCUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T06:02:30.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DeepSeekProvider.cs",
+              "DocumentMoniker": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\AI\\Providers\\DeepSeek\\DeepSeekProvider.cs",
+              "RelativeDocumentMoniker": "AragonStudioAI\\AI\\Providers\\DeepSeek\\DeepSeekProvider.cs",
+              "ToolTip": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\AI\\Providers\\DeepSeek\\DeepSeekProvider.cs",
+              "RelativeToolTip": "AragonStudioAI\\AI\\Providers\\DeepSeek\\DeepSeekProvider.cs",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAkwJoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T05:00:47.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ConversationContext.cs",
+              "DocumentMoniker": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\Context\\ConversationContext.cs",
+              "RelativeDocumentMoniker": "AragonStudioAI\\Context\\ConversationContext.cs",
+              "ToolTip": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\Context\\ConversationContext.cs",
+              "RelativeToolTip": "AragonStudioAI\\Context\\ConversationContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T04:57:50.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\UI\\Main\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "AragonStudioAI\\UI\\Main\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\UI\\Main\\MainWindow.xaml.cs",
+              "RelativeToolTip": "AragonStudioAI\\UI\\Main\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAAwGIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T22:14:37.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ChatMessage.cs",
+              "DocumentMoniker": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\Domain\\ValueObject\\ChatMessage.cs",
+              "RelativeDocumentMoniker": "AragonStudioAI\\Domain\\ValueObject\\ChatMessage.cs",
+              "ToolTip": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\Domain\\ValueObject\\ChatMessage.cs",
+              "RelativeToolTip": "AragonStudioAI\\Domain\\ValueObject\\ChatMessage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T06:00:35.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AppSettings.cs",
+              "DocumentMoniker": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\Configuration\\AppSettings.cs",
+              "RelativeDocumentMoniker": "AragonStudioAI\\Configuration\\AppSettings.cs",
+              "ToolTip": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\Configuration\\AppSettings.cs",
+              "RelativeToolTip": "AragonStudioAI\\Configuration\\AppSettings.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAkwCYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T05:00:07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IAIProvider.cs",
+              "DocumentMoniker": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\AI\\Contracts\\IAIProvider.cs",
+              "RelativeDocumentMoniker": "AragonStudioAI\\AI\\Contracts\\IAIProvider.cs",
+              "ToolTip": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\AI\\Contracts\\IAIProvider.cs",
+              "RelativeToolTip": "AragonStudioAI\\AI\\Contracts\\IAIProvider.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T04:59:37.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "RevitContext.cs",
+              "DocumentMoniker": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\Context\\RevitContext.cs",
+              "RelativeDocumentMoniker": "AragonStudioAI\\Context\\RevitContext.cs",
+              "ToolTip": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\Context\\RevitContext.cs",
+              "RelativeToolTip": "AragonStudioAI\\Context\\RevitContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T04:58:58.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "UserContext.cs",
+              "DocumentMoniker": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\Context\\UserContext.cs",
+              "RelativeDocumentMoniker": "AragonStudioAI\\Context\\UserContext.cs",
+              "ToolTip": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\Context\\UserContext.cs",
+              "RelativeToolTip": "AragonStudioAI\\Context\\UserContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T04:57:33.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "SessionContext.cs",
+              "DocumentMoniker": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\Context\\SessionContext.cs",
+              "RelativeDocumentMoniker": "AragonStudioAI\\Context\\SessionContext.cs",
+              "ToolTip": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\Context\\SessionContext.cs",
+              "RelativeToolTip": "AragonStudioAI\\Context\\SessionContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T04:57:16.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AragonStudioAI.csproj",
+              "DocumentMoniker": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\AragonStudioAI.csproj",
+              "RelativeDocumentMoniker": "AragonStudioAI\\AragonStudioAI.csproj",
+              "ToolTip": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\AragonStudioAI.csproj",
+              "RelativeToolTip": "AragonStudioAI\\AragonStudioAI.csproj",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-07-14T00:38:11.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\UI\\Main\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "AragonStudioAI\\UI\\Main\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\eriks\\source\\repos\\AragonStudioAI\\AragonStudioAI\\UI\\Main\\MainWindow.xaml",
+              "RelativeToolTip": "AragonStudioAI\\UI\\Main\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-07-13T22:14:21.329Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

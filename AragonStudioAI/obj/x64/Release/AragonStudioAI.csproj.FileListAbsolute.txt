@@ -1,0 +1,17 @@
+C:\Users\eriks\source\repos\AragonStudioAI\AragonStudioAI\bin\x64\Release\Resources\Icons\AragonStudioAI.svg
+C:\Users\eriks\source\repos\AragonStudioAI\AragonStudioAI\bin\x64\Release\AragonStudioAI.deps.json
+C:\Users\eriks\source\repos\AragonStudioAI\AragonStudioAI\bin\x64\Release\AragonStudioAI.dll
+C:\Users\eriks\source\repos\AragonStudioAI\AragonStudioAI\bin\x64\Release\AragonStudioAI.pdb
+C:\Users\eriks\source\repos\AragonStudioAI\AragonStudioAI\obj\x64\Release\AragonStudioAI.csproj.AssemblyReference.cache
+C:\Users\eriks\source\repos\AragonStudioAI\AragonStudioAI\obj\x64\Release\UI\Main\MainWindow.baml
+C:\Users\eriks\source\repos\AragonStudioAI\AragonStudioAI\obj\x64\Release\UI\Main\MainWindow.g.cs
+C:\Users\eriks\source\repos\AragonStudioAI\AragonStudioAI\obj\x64\Release\AragonStudioAI_MarkupCompile.cache
+C:\Users\eriks\source\repos\AragonStudioAI\AragonStudioAI\obj\x64\Release\AragonStudioAI.g.resources
+C:\Users\eriks\source\repos\AragonStudioAI\AragonStudioAI\obj\x64\Release\AragonStudioAI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\eriks\source\repos\AragonStudioAI\AragonStudioAI\obj\x64\Release\AragonStudioAI.AssemblyInfoInputs.cache
+C:\Users\eriks\source\repos\AragonStudioAI\AragonStudioAI\obj\x64\Release\AragonStudioAI.AssemblyInfo.cs
+C:\Users\eriks\source\repos\AragonStudioAI\AragonStudioAI\obj\x64\Release\AragonStudioAI.csproj.CoreCompileInputs.cache
+C:\Users\eriks\source\repos\AragonStudioAI\AragonStudioAI\obj\x64\Release\AragonStudioAI.dll
+C:\Users\eriks\source\repos\AragonStudioAI\AragonStudioAI\obj\x64\Release\refint\AragonStudioAI.dll
+C:\Users\eriks\source\repos\AragonStudioAI\AragonStudioAI\obj\x64\Release\AragonStudioAI.pdb
+C:\Users\eriks\source\repos\AragonStudioAI\AragonStudioAI\obj\x64\Release\ref\AragonStudioAI.dll
